@@ -9,7 +9,7 @@ public class printNnatnum {
     }
 
     public static void main(String args[]){
-        int n = 110;
+        int n = 1110;
         System.out.println(Nsum(n));
     }
 }
